@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "money-cli"
+description = "Geldkalender fürs Terminal: zwei Jahre nebeneinander, mit Plan für Schulden und Erspartes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "bogtube" }]
+dependencies = []
+dynamic = ["version"]
+
+[project.scripts]
+money = "money_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bogtube/money-cli"
+
+[tool.setuptools]
+packages = ["money_cli"]
+
+[tool.setuptools.package-data]
+money_cli = ["vorlage.toml"]
+
+[tool.setuptools.dynamic]
+version = { attr = "money_cli.__version__" }

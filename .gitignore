@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+# eigene Finanzdaten gehören nie ins Repo
+*.csv
+*.sqlite
+config.toml
